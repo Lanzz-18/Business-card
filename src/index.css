@@ -102,3 +102,29 @@ body {
   padding: 2vh;
   border-radius: 3vh;
 }
+
+/* Dark mode and Light mode button */
+#button-element {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 12vh;
+  padding: 1vh 3vh;
+  border-radius: 2vh;
+  background-color: rgba(0, 0, 0, 0.392);
+  color: white;
+  outline: none;
+  border: none;
+  position: relative;
+  box-shadow: 0px 0px 0.5vh black;
+}
+
+#circle-btn {
+  position: absolute;
+  border-radius: 5vh;
+  left: 0;
+  height: fit-content;
+  width: fit-content;
+  padding: 2vh;
+  background-color: rgba(255, 255, 255, 0.349);
+}
