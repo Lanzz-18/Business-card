@@ -1,0 +1,104 @@
+* {
+  font-family: Lexend, Arial, Helvetica, sans-serif;
+}
+body {
+  background-color: #23252c;
+  color: white;
+}
+
+#card {
+  max-height: 780px;
+  max-width: 45vh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  margin: 0 auto;
+  border-radius: 5px;
+  box-shadow: 0px 0px 1vh rgba(0, 0, 0, 0.266);
+}
+
+#img-bg {
+  background-image: url("./images/DSC03145.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center 20%;
+  min-height: 30vh;
+  min-width: 45vh;
+  margin: 0;
+  padding: 0;
+}
+
+#main-content {
+  padding: 2vh;
+  background-color: #1a1b21;
+}
+
+#name {
+  font-weight: 900;
+  font-size: 4vh;
+  margin: 0;
+  text-align: center;
+}
+
+#status {
+  color: #f3bf99;
+  font-size: 2vh;
+  text-align: center;
+}
+
+#website {
+  font-size: 1.5vh;
+  text-align: center;
+}
+
+#social-links {
+  display: flex;
+  margin-top: 3vh;
+  justify-content: space-between;
+}
+
+.social-link-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2vh;
+  padding: 0vh 1vh;
+  margin: 0;
+  border-radius: 1vh;
+  height: 30px;
+  width: 100px;
+}
+
+.email-link {
+  background-color: rgb(255, 102, 102);
+}
+
+.linkedin-link {
+  background-color: rgb(0, 123, 255);
+}
+
+.social-link-item > img {
+  height: 20px;
+  width: 20px;
+  display: flex;
+}
+
+.descript-title {
+  font-size: 3vh;
+  margin: 3vh 0 0 0;
+}
+
+.descript-info {
+  font-size: 2vh;
+}
+
+#card-footer {
+  background-color: #161619;
+}
+
+#card-footer > img {
+  height: 5vh;
+  width: 30px;
+  padding: 2vh;
+  border-radius: 3vh;
+}
